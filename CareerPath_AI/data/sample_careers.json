@@ -1,0 +1,797 @@
+{
+ "careers": [
+  {
+   "title": "Python Developer",
+   "domain": "Software Development",
+   "description": "Builds applications, scripts, automation and back-end services using Python.",
+   "core_skills": [
+    "Python",
+    "OOP",
+    "Data Structures",
+    "SQL",
+    "Git",
+    "REST APIs"
+   ],
+   "supporting_skills": [
+    "Flask",
+    "Django",
+    "Testing",
+    "Linux",
+    "Problem Solving"
+   ],
+   "interest_keywords": "python scripting automation backend software development apis applications",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Official Python Tutorial",
+     "url": "https://docs.python.org/3/tutorial/"
+    },
+    {
+     "name": "Python Roadmap (roadmap.sh)",
+     "url": "https://roadmap.sh/python"
+    },
+    {
+     "name": "Flask Documentation",
+     "url": "https://flask.palletsprojects.com/"
+    }
+   ],
+   "next_steps": [
+    "Build two small Python projects and publish them on GitHub",
+    "Learn Flask or Django by building a CRUD app",
+    "Practise data structure problems weekly"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Python fundamentals",
+     "Variables and data types",
+     "Conditional statements",
+     "Loops",
+     "Functions and modules"
+    ],
+    "Intermediate": [
+     "Object-oriented programming",
+     "Data structures (lists, dicts, sets)",
+     "Exception handling and file handling",
+     "SQL with SQLite",
+     "Consuming REST APIs"
+    ],
+    "Advanced": [
+     "Flask or Django web framework",
+     "Git and GitHub workflow",
+     "Unit testing with unittest or pytest",
+     "Deploying a small web app",
+     "Build a real-world portfolio project"
+    ]
+   }
+  },
+  {
+   "title": "Java Developer",
+   "domain": "Software Development",
+   "description": "Develops enterprise and Android-style applications using Java and its ecosystem.",
+   "core_skills": [
+    "Java",
+    "OOP",
+    "Data Structures",
+    "SQL",
+    "Git"
+   ],
+   "supporting_skills": [
+    "Spring Boot",
+    "REST APIs",
+    "MySQL",
+    "Testing",
+    "Algorithms"
+   ],
+   "interest_keywords": "java enterprise applications object oriented backend android software",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Dev.java Learn",
+     "url": "https://dev.java/learn/"
+    },
+    {
+     "name": "Spring Guides",
+     "url": "https://spring.io/guides"
+    },
+    {
+     "name": "Java Roadmap (roadmap.sh)",
+     "url": "https://roadmap.sh/java"
+    }
+   ],
+   "next_steps": [
+    "Practise core Java and collections daily",
+    "Build a console project then a Spring Boot REST API",
+    "Solve algorithm problems regularly"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Java syntax and data types",
+     "Control flow and loops",
+     "Methods and arrays",
+     "Classes and objects",
+     "Strings and basic input/output"
+    ],
+    "Intermediate": [
+     "OOP: inheritance, polymorphism, interfaces",
+     "Collections framework",
+     "Exception handling",
+     "JDBC with MySQL",
+     "Multithreading basics"
+    ],
+    "Advanced": [
+     "Spring Boot REST API",
+     "Hibernate / JPA",
+     "Unit testing with JUnit",
+     "Git and GitHub",
+     "Build and deploy a full project"
+    ]
+   }
+  },
+  {
+   "title": "Full Stack Developer",
+   "domain": "Web Development",
+   "description": "Builds both the user-facing website and the server and database behind it.",
+   "core_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "SQL",
+    "Git"
+   ],
+   "supporting_skills": [
+    "REST APIs",
+    "MongoDB",
+    "Docker",
+    "TypeScript",
+    "Testing"
+   ],
+   "interest_keywords": "web development websites full stack frontend backend javascript apps",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "MDN Learn Web Development",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn"
+    },
+    {
+     "name": "React Official Tutorial",
+     "url": "https://react.dev/learn"
+    },
+    {
+     "name": "Full Stack Roadmap (roadmap.sh)",
+     "url": "https://roadmap.sh/full-stack"
+    }
+   ],
+   "next_steps": [
+    "Build a complete CRUD web app with login",
+    "Learn React and a Node.js back end",
+    "Deploy one project online"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "HTML structure and forms",
+     "CSS layout (flexbox, grid)",
+     "JavaScript basics",
+     "DOM manipulation",
+     "Git basics"
+    ],
+    "Intermediate": [
+     "React components and state",
+     "Node.js and Express",
+     "REST API design",
+     "SQL or MongoDB",
+     "Authentication basics"
+    ],
+    "Advanced": [
+     "TypeScript",
+     "Testing front end and back end",
+     "Docker basics",
+     "Deploying a full stack app",
+     "Build a portfolio project with login and database"
+    ]
+   }
+  },
+  {
+   "title": "Frontend Developer",
+   "domain": "Web Development",
+   "description": "Creates responsive, interactive user interfaces for websites and web apps.",
+   "core_skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Git"
+   ],
+   "supporting_skills": [
+    "TypeScript",
+    "Bootstrap",
+    "Tailwind CSS",
+    "Figma",
+    "Testing",
+    "REST APIs"
+   ],
+   "interest_keywords": "web design user interface responsive websites javascript animation frontend",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "MDN Learn Web Development",
+     "url": "https://developer.mozilla.org/en-US/docs/Learn"
+    },
+    {
+     "name": "React Official Tutorial",
+     "url": "https://react.dev/learn"
+    },
+    {
+     "name": "Frontend Roadmap (roadmap.sh)",
+     "url": "https://roadmap.sh/frontend"
+    }
+   ],
+   "next_steps": [
+    "Clone three real websites for practice",
+    "Learn React and one CSS framework",
+    "Publish a portfolio site"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "HTML5 semantic elements",
+     "CSS box model and flexbox",
+     "CSS grid and responsive design",
+     "JavaScript fundamentals",
+     "Git basics"
+    ],
+    "Intermediate": [
+     "DOM and events",
+     "React components, props and state",
+     "Fetching data from APIs",
+     "Bootstrap or Tailwind CSS",
+     "Accessibility basics"
+    ],
+    "Advanced": [
+     "TypeScript",
+     "Component testing",
+     "Performance optimisation",
+     "Reading Figma designs",
+     "Build and deploy a portfolio website"
+    ]
+   }
+  },
+  {
+   "title": "Backend Developer",
+   "domain": "Software Development",
+   "description": "Designs servers, databases and APIs that power applications.",
+   "core_skills": [
+    "SQL",
+    "REST APIs",
+    "Git",
+    "Data Structures",
+    "Linux"
+   ],
+   "supporting_skills": [
+    "Python",
+    "Java",
+    "Node.js",
+    "Docker",
+    "PostgreSQL",
+    "MongoDB",
+    "Testing"
+   ],
+   "interest_keywords": "backend server database api scalability systems security software",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Backend Roadmap (roadmap.sh)",
+     "url": "https://roadmap.sh/backend"
+    },
+    {
+     "name": "PostgreSQL Docs",
+     "url": "https://www.postgresql.org/docs/"
+    },
+    {
+     "name": "Docker Get Started",
+     "url": "https://docs.docker.com/get-started/"
+    }
+   ],
+   "next_steps": [
+    "Build a REST API with a database",
+    "Learn Linux command line basics",
+    "Add authentication and tests to a project"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "One backend language (Python, Java or Node.js)",
+     "Data structures basics",
+     "Linux command line",
+     "SQL basics",
+     "Git basics"
+    ],
+    "Intermediate": [
+     "Relational database design",
+     "REST API design",
+     "Authentication and sessions",
+     "Error handling and logging",
+     "PostgreSQL or MongoDB"
+    ],
+    "Advanced": [
+     "Docker containers",
+     "Automated testing",
+     "Caching and performance",
+     "Deployment on a cloud VM",
+     "Build a production-style API project"
+    ]
+   }
+  },
+  {
+   "title": "Data Analyst",
+   "domain": "Data & Analytics",
+   "description": "Collects, cleans and analyses data to help organisations make decisions.",
+   "core_skills": [
+    "SQL",
+    "Excel",
+    "Python",
+    "Pandas",
+    "Data Visualization",
+    "Statistics"
+   ],
+   "supporting_skills": [
+    "Power BI",
+    "Tableau",
+    "NumPy",
+    "Matplotlib",
+    "Communication"
+   ],
+   "interest_keywords": "data analysis analytics dashboards statistics business insights reports excel",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn"
+    },
+    {
+     "name": "Pandas Documentation",
+     "url": "https://pandas.pydata.org/docs/"
+    },
+    {
+     "name": "Data Analyst Roadmap",
+     "url": "https://roadmap.sh/data-analyst"
+    }
+   ],
+   "next_steps": [
+    "Complete a Pandas data-cleaning project on a public dataset",
+    "Build one dashboard in Power BI or Tableau",
+    "Practise SQL queries daily"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Excel formulas and pivot tables",
+     "Basic statistics",
+     "SQL SELECT, WHERE, JOIN",
+     "Python basics",
+     "Reading and describing data"
+    ],
+    "Intermediate": [
+     "Pandas data cleaning",
+     "Data visualisation with Matplotlib or Plotly",
+     "Aggregations and GROUP BY",
+     "Exploratory data analysis",
+     "Descriptive statistics"
+    ],
+    "Advanced": [
+     "Power BI or Tableau dashboards",
+     "A/B testing basics",
+     "Storytelling with data",
+     "Automating reports with Python",
+     "Build a portfolio of 3 analysis projects"
+    ]
+   }
+  },
+  {
+   "title": "Data Scientist",
+   "domain": "Data & Analytics",
+   "description": "Uses statistics and machine learning to extract insights and build predictive models.",
+   "core_skills": [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Statistics",
+    "Machine Learning",
+    "Scikit-learn",
+    "Data Visualization"
+   ],
+   "supporting_skills": [
+    "SQL",
+    "Matplotlib",
+    "Deep Learning",
+    "TensorFlow",
+    "PyTorch"
+   ],
+   "interest_keywords": "data science machine learning prediction statistics research analysis models",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Kaggle Learn",
+     "url": "https://www.kaggle.com/learn"
+    },
+    {
+     "name": "Scikit-learn User Guide",
+     "url": "https://scikit-learn.org/stable/user_guide.html"
+    },
+    {
+     "name": "AI & Data Scientist Roadmap",
+     "url": "https://roadmap.sh/ai-data-scientist"
+    }
+   ],
+   "next_steps": [
+    "Finish 2 end-to-end ML projects on public datasets",
+    "Strengthen statistics and probability",
+    "Learn feature engineering and model evaluation"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Python basics",
+     "NumPy arrays",
+     "Pandas data frames",
+     "Basic statistics and probability",
+     "Data visualisation"
+    ],
+    "Intermediate": [
+     "Exploratory data analysis",
+     "Supervised learning with scikit-learn",
+     "Model evaluation and cross-validation",
+     "Feature engineering",
+     "SQL for data extraction"
+    ],
+    "Advanced": [
+     "Unsupervised learning",
+     "Introduction to deep learning",
+     "Model deployment basics",
+     "Experiment tracking",
+     "Capstone data science project"
+    ]
+   }
+  },
+  {
+   "title": "Machine Learning Engineer",
+   "domain": "AI & Machine Learning",
+   "description": "Builds, trains and deploys machine learning models in production systems.",
+   "core_skills": [
+    "Python",
+    "Machine Learning",
+    "Scikit-learn",
+    "Deep Learning",
+    "NumPy",
+    "Git"
+   ],
+   "supporting_skills": [
+    "TensorFlow",
+    "PyTorch",
+    "Docker",
+    "SQL",
+    "Statistics",
+    "Computer Vision",
+    "NLP"
+   ],
+   "interest_keywords": "machine learning models training deployment neural networks deep learning engineering",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Scikit-learn User Guide",
+     "url": "https://scikit-learn.org/stable/user_guide.html"
+    },
+    {
+     "name": "TensorFlow Tutorials",
+     "url": "https://www.tensorflow.org/tutorials"
+    },
+    {
+     "name": "PyTorch Tutorials",
+     "url": "https://pytorch.org/tutorials/"
+    }
+   ],
+   "next_steps": [
+    "Train and evaluate a CNN on an image dataset",
+    "Learn to wrap a model in an API",
+    "Learn Docker for model deployment"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Python and NumPy",
+     "Linear algebra and probability basics",
+     "Supervised learning concepts",
+     "Scikit-learn basics",
+     "Git basics"
+    ],
+    "Intermediate": [
+     "Model evaluation and tuning",
+     "Neural networks with TensorFlow or PyTorch",
+     "CNNs for images",
+     "Data pipelines",
+     "SQL basics"
+    ],
+    "Advanced": [
+     "Model serving with an API",
+     "Docker for ML",
+     "Experiment tracking",
+     "NLP or computer vision specialisation",
+     "End-to-end deployed ML project"
+    ]
+   }
+  },
+  {
+   "title": "AI Engineer",
+   "domain": "AI & Machine Learning",
+   "description": "Builds intelligent applications using ML models, language models and AI services.",
+   "core_skills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "NLP",
+    "REST APIs"
+   ],
+   "supporting_skills": [
+    "LangChain",
+    "Prompt Engineering",
+    "Streamlit",
+    "TensorFlow",
+    "PyTorch",
+    "Computer Vision",
+    "Docker",
+    "Git"
+   ],
+   "interest_keywords": "artificial intelligence chatbots language models generative ai nlp applications automation",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "AI Engineer Roadmap",
+     "url": "https://roadmap.sh/ai-engineer"
+    },
+    {
+     "name": "LangChain Docs",
+     "url": "https://python.langchain.com/docs/"
+    },
+    {
+     "name": "Hugging Face Learn",
+     "url": "https://huggingface.co/learn"
+    }
+   ],
+   "next_steps": [
+    "Build a chatbot or Q&A app using an LLM API",
+    "Learn prompt design and LangChain basics",
+    "Deploy an AI demo with Streamlit"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Python fundamentals",
+     "Machine learning basics",
+     "Working with REST APIs",
+     "JSON and data handling",
+     "Git basics"
+    ],
+    "Intermediate": [
+     "Deep learning basics",
+     "NLP with Python",
+     "Prompt engineering",
+     "Calling LLM APIs",
+     "Building small apps with Streamlit"
+    ],
+    "Advanced": [
+     "LangChain and retrieval-based apps",
+     "Evaluating AI outputs",
+     "Deploying AI apps",
+     "Docker basics",
+     "Capstone AI application"
+    ]
+   }
+  },
+  {
+   "title": "UI/UX Designer",
+   "domain": "Design",
+   "description": "Designs intuitive, attractive digital products based on user research.",
+   "core_skills": [
+    "Figma",
+    "UI Design",
+    "UX Research",
+    "Wireframing"
+   ],
+   "supporting_skills": [
+    "HTML",
+    "CSS",
+    "Communication",
+    "Problem Solving"
+   ],
+   "interest_keywords": "design creativity user experience user interface visual layout prototype",
+   "relevant_branches": [
+    "computer,information technology,design,multimedia,software,it"
+   ],
+   "resources": [
+    {
+     "name": "Figma Learn Design",
+     "url": "https://www.figma.com/resources/learn-design/"
+    },
+    {
+     "name": "Nielsen Norman Group Articles",
+     "url": "https://www.nngroup.com/articles/"
+    },
+    {
+     "name": "UX Design Roadmap",
+     "url": "https://roadmap.sh/ux-design"
+    }
+   ],
+   "next_steps": [
+    "Redesign one existing app screen in Figma",
+    "Learn user research basics and write a case study",
+    "Publish a design portfolio"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Design principles: colour, typography, spacing",
+     "Figma basics",
+     "Reading a design brief",
+     "Sketching ideas",
+     "Understanding user needs"
+    ],
+    "Intermediate": [
+     "Wireframing",
+     "User research and interviews",
+     "Building reusable components in Figma",
+     "Interactive prototypes",
+     "Usability testing"
+    ],
+    "Advanced": [
+     "Design systems",
+     "Accessibility guidelines",
+     "Working with developers (handoff)",
+     "Case-study writing",
+     "Portfolio of 3 case studies"
+    ]
+   }
+  },
+  {
+   "title": "Cybersecurity Analyst",
+   "domain": "Security",
+   "description": "Protects systems and networks by finding vulnerabilities and monitoring threats.",
+   "core_skills": [
+    "Networking",
+    "Cybersecurity",
+    "Linux",
+    "Cryptography",
+    "Ethical Hacking"
+   ],
+   "supporting_skills": [
+    "Python",
+    "SQL",
+    "Problem Solving",
+    "Cloud Computing"
+   ],
+   "interest_keywords": "security hacking networks privacy threats protection vulnerabilities forensics",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "Cyber Security Roadmap",
+     "url": "https://roadmap.sh/cyber-security"
+    },
+    {
+     "name": "OWASP Top Ten",
+     "url": "https://owasp.org/www-project-top-ten/"
+    },
+    {
+     "name": "TryHackMe (practice labs)",
+     "url": "https://tryhackme.com"
+    }
+   ],
+   "next_steps": [
+    "Practise on legal labs (e.g. TryHackMe)",
+    "Learn networking and Linux deeply",
+    "Study the OWASP Top Ten"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Computer networks basics (TCP/IP, DNS, HTTP)",
+     "Linux command line",
+     "Security fundamentals (CIA triad)",
+     "Basic cryptography concepts",
+     "Safe lab setup"
+    ],
+    "Intermediate": [
+     "Network scanning basics",
+     "Web vulnerabilities (OWASP Top Ten)",
+     "Password and hash concepts",
+     "Python scripting for security",
+     "Log analysis"
+    ],
+    "Advanced": [
+     "Vulnerability assessment on legal labs",
+     "Incident response basics",
+     "Cloud security basics",
+     "Writing security reports",
+     "Capture-the-flag practice"
+    ]
+   }
+  },
+  {
+   "title": "Cloud Engineer",
+   "domain": "Cloud & DevOps",
+   "description": "Builds and manages cloud infrastructure and deployment pipelines.",
+   "core_skills": [
+    "Cloud Computing",
+    "AWS",
+    "Linux",
+    "Networking",
+    "Docker"
+   ],
+   "supporting_skills": [
+    "Azure",
+    "Kubernetes",
+    "Terraform",
+    "CI/CD",
+    "Python",
+    "Git"
+   ],
+   "interest_keywords": "cloud infrastructure devops deployment servers automation scalability",
+   "relevant_branches": [
+    "computer,information technology,software,electronics,data science,artificial intelligence,computer science,it"
+   ],
+   "resources": [
+    {
+     "name": "AWS Training",
+     "url": "https://aws.amazon.com/training/"
+    },
+    {
+     "name": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/training/"
+    },
+    {
+     "name": "DevOps Roadmap",
+     "url": "https://roadmap.sh/devops"
+    }
+   ],
+   "next_steps": [
+    "Create a free-tier cloud account and deploy a web app",
+    "Learn Docker then Kubernetes basics",
+    "Practise CI/CD with GitHub Actions"
+   ],
+   "roadmap": {
+    "Beginner": [
+     "Linux command line",
+     "Networking basics",
+     "Cloud computing concepts",
+     "Git basics",
+     "Python or Bash scripting"
+    ],
+    "Intermediate": [
+     "AWS core services (EC2, S3, IAM)",
+     "Docker containers",
+     "Virtual networks and security groups",
+     "Monitoring basics",
+     "Databases in the cloud"
+    ],
+    "Advanced": [
+     "Kubernetes basics",
+     "Terraform (infrastructure as code)",
+     "CI/CD pipelines",
+     "Cost management",
+     "Cloud certification practice and a deployed project"
+    ]
+   }
+  }
+ ]
+}

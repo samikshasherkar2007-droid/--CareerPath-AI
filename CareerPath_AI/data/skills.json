@@ -1,0 +1,473 @@
+{
+ "Python": {
+  "category": "language",
+  "aliases": [
+   "python"
+  ]
+ },
+ "Java": {
+  "category": "language",
+  "aliases": [
+   "java"
+  ]
+ },
+ "JavaScript": {
+  "category": "language",
+  "aliases": [
+   "ecmascript",
+   "javascript",
+   "js"
+  ]
+ },
+ "TypeScript": {
+  "category": "language",
+  "aliases": [
+   "typescript"
+  ]
+ },
+ "C": {
+  "category": "language",
+  "aliases": [
+   "c language",
+   "c programming"
+  ]
+ },
+ "C++": {
+  "category": "language",
+  "aliases": [
+   "c++",
+   "cpp"
+  ]
+ },
+ "C#": {
+  "category": "language",
+  "aliases": [
+   "c#",
+   "csharp"
+  ]
+ },
+ "SQL": {
+  "category": "database",
+  "aliases": [
+   "sql",
+   "structured query language"
+  ]
+ },
+ "HTML": {
+  "category": "web",
+  "aliases": [
+   "html",
+   "html5"
+  ]
+ },
+ "CSS": {
+  "category": "web",
+  "aliases": [
+   "css",
+   "css3"
+  ]
+ },
+ "React": {
+  "category": "web",
+  "aliases": [
+   "react",
+   "react.js",
+   "reactjs"
+  ]
+ },
+ "Angular": {
+  "category": "web",
+  "aliases": [
+   "angular",
+   "angularjs"
+  ]
+ },
+ "Node.js": {
+  "category": "web",
+  "aliases": [
+   "node js",
+   "node.js",
+   "nodejs"
+  ]
+ },
+ "Bootstrap": {
+  "category": "web",
+  "aliases": [
+   "bootstrap"
+  ]
+ },
+ "Tailwind CSS": {
+  "category": "web",
+  "aliases": [
+   "tailwind",
+   "tailwind css"
+  ]
+ },
+ "Flask": {
+  "category": "framework",
+  "aliases": [
+   "flask"
+  ]
+ },
+ "Django": {
+  "category": "framework",
+  "aliases": [
+   "django"
+  ]
+ },
+ "Spring Boot": {
+  "category": "framework",
+  "aliases": [
+   "spring boot",
+   "spring framework",
+   "springboot"
+  ]
+ },
+ "REST APIs": {
+  "category": "web",
+  "aliases": [
+   "api development",
+   "rest api",
+   "rest apis",
+   "restful",
+   "restful api"
+  ]
+ },
+ "Git": {
+  "category": "tool",
+  "aliases": [
+   "git"
+  ]
+ },
+ "GitHub": {
+  "category": "tool",
+  "aliases": [
+   "github"
+  ]
+ },
+ "Docker": {
+  "category": "cloud",
+  "aliases": [
+   "containerization",
+   "docker"
+  ]
+ },
+ "Kubernetes": {
+  "category": "cloud",
+  "aliases": [
+   "k8s",
+   "kubernetes"
+  ]
+ },
+ "AWS": {
+  "category": "cloud",
+  "aliases": [
+   "amazon web services",
+   "aws"
+  ]
+ },
+ "Azure": {
+  "category": "cloud",
+  "aliases": [
+   "azure",
+   "microsoft azure"
+  ]
+ },
+ "Linux": {
+  "category": "tool",
+  "aliases": [
+   "bash",
+   "linux",
+   "shell scripting",
+   "ubuntu",
+   "unix"
+  ]
+ },
+ "Pandas": {
+  "category": "data",
+  "aliases": [
+   "pandas"
+  ]
+ },
+ "NumPy": {
+  "category": "data",
+  "aliases": [
+   "numpy"
+  ]
+ },
+ "Matplotlib": {
+  "category": "data",
+  "aliases": [
+   "matplotlib",
+   "seaborn"
+  ]
+ },
+ "Scikit-learn": {
+  "category": "ml",
+  "aliases": [
+   "scikit learn",
+   "scikit-learn",
+   "sklearn"
+  ]
+ },
+ "TensorFlow": {
+  "category": "ml",
+  "aliases": [
+   "keras",
+   "tensorflow"
+  ]
+ },
+ "PyTorch": {
+  "category": "ml",
+  "aliases": [
+   "pytorch",
+   "torch"
+  ]
+ },
+ "Machine Learning": {
+  "category": "ml",
+  "aliases": [
+   "machine learning",
+   "ml models"
+  ]
+ },
+ "Deep Learning": {
+  "category": "ml",
+  "aliases": [
+   "cnn",
+   "deep learning",
+   "neural network",
+   "neural networks"
+  ]
+ },
+ "NLP": {
+  "category": "ml",
+  "aliases": [
+   "natural language processing",
+   "nlp"
+  ]
+ },
+ "Computer Vision": {
+  "category": "ml",
+  "aliases": [
+   "computer vision",
+   "image processing",
+   "opencv"
+  ]
+ },
+ "Statistics": {
+  "category": "data",
+  "aliases": [
+   "probability",
+   "statistical analysis",
+   "statistics"
+  ]
+ },
+ "Data Visualization": {
+  "category": "data",
+  "aliases": [
+   "dashboards",
+   "data visualisation",
+   "data visualization",
+   "plotly"
+  ]
+ },
+ "Excel": {
+  "category": "data",
+  "aliases": [
+   "excel",
+   "microsoft excel",
+   "ms excel"
+  ]
+ },
+ "Power BI": {
+  "category": "data",
+  "aliases": [
+   "power bi",
+   "powerbi"
+  ]
+ },
+ "Tableau": {
+  "category": "data",
+  "aliases": [
+   "tableau"
+  ]
+ },
+ "MongoDB": {
+  "category": "database",
+  "aliases": [
+   "mongo db",
+   "mongodb"
+  ]
+ },
+ "MySQL": {
+  "category": "database",
+  "aliases": [
+   "mysql"
+  ]
+ },
+ "PostgreSQL": {
+  "category": "database",
+  "aliases": [
+   "postgres",
+   "postgresql"
+  ]
+ },
+ "OOP": {
+  "category": "concept",
+  "aliases": [
+   "object oriented",
+   "object-oriented",
+   "oop"
+  ]
+ },
+ "Data Structures": {
+  "category": "concept",
+  "aliases": [
+   "data structures",
+   "dsa"
+  ]
+ },
+ "Algorithms": {
+  "category": "concept",
+  "aliases": [
+   "algorithm design",
+   "algorithms"
+  ]
+ },
+ "Figma": {
+  "category": "design",
+  "aliases": [
+   "figma"
+  ]
+ },
+ "UI Design": {
+  "category": "design",
+  "aliases": [
+   "ui design",
+   "ui/ux",
+   "user interface design"
+  ]
+ },
+ "UX Research": {
+  "category": "design",
+  "aliases": [
+   "usability testing",
+   "user research",
+   "ux research"
+  ]
+ },
+ "Wireframing": {
+  "category": "design",
+  "aliases": [
+   "prototyping",
+   "wireframe",
+   "wireframes",
+   "wireframing"
+  ]
+ },
+ "Networking": {
+  "category": "security",
+  "aliases": [
+   "computer networks",
+   "networking",
+   "tcp/ip"
+  ]
+ },
+ "Cybersecurity": {
+  "category": "security",
+  "aliases": [
+   "cyber security",
+   "cybersecurity",
+   "information security",
+   "network security"
+  ]
+ },
+ "Ethical Hacking": {
+  "category": "security",
+  "aliases": [
+   "ethical hacking",
+   "kali linux",
+   "penetration testing",
+   "pentesting"
+  ]
+ },
+ "Cryptography": {
+  "category": "security",
+  "aliases": [
+   "cryptography",
+   "encryption"
+  ]
+ },
+ "Cloud Computing": {
+  "category": "cloud",
+  "aliases": [
+   "cloud computing",
+   "cloud platforms"
+  ]
+ },
+ "CI/CD": {
+  "category": "cloud",
+  "aliases": [
+   "ci/cd",
+   "cicd",
+   "github actions",
+   "jenkins"
+  ]
+ },
+ "Terraform": {
+  "category": "cloud",
+  "aliases": [
+   "infrastructure as code",
+   "terraform"
+  ]
+ },
+ "Testing": {
+  "category": "tool",
+  "aliases": [
+   "junit",
+   "pytest",
+   "software testing",
+   "testing",
+   "unit testing",
+   "unittest"
+  ]
+ },
+ "Streamlit": {
+  "category": "framework",
+  "aliases": [
+   "streamlit"
+  ]
+ },
+ "LangChain": {
+  "category": "ml",
+  "aliases": [
+   "langchain"
+  ]
+ },
+ "Prompt Engineering": {
+  "category": "ml",
+  "aliases": [
+   "generative ai",
+   "llm",
+   "llms",
+   "prompt engineering"
+  ]
+ },
+ "Problem Solving": {
+  "category": "soft",
+  "aliases": [
+   "problem solving",
+   "problem-solving"
+  ]
+ },
+ "Communication": {
+  "category": "soft",
+  "aliases": [
+   "communication",
+   "communication skills",
+   "presentation skills",
+   "teamwork"
+  ]
+ }
+}
